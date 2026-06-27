@@ -11,7 +11,7 @@ export default function Header() {
       <nav className="container-custom">
         <div className="flex h-16 items-center justify-between">
           <Link to="/">
-            <img src={logo} alt="ARKMONT - Industrial Engineering and Technical Services" className="h-10 sm:h-12 w-auto mix-blend-multiply contrast-125" />
+            <img src={logo} alt="ARKMONT - Industrial Engineering and Technical Services" className="h-12 sm:h-14 w-auto mix-blend-multiply contrast-125" />
           </Link>
           <div className="hidden lg:flex items-center gap-1">
             {navigation.map(([label, to]) => (

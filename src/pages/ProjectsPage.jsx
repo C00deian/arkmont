@@ -1,9 +1,14 @@
+import { useState } from "react";
 import CTA from "../components/ui/CTA";
 import PageHero from "../components/ui/PageHero";
 import Reveal from "../components/ui/Reveal";
 import { projects } from "../data/siteData";
 
 export default function ProjectsPage() {
+  const filters = ["All projects", "Commissioning", "Maintenance", "Safety systems"];
+  const [activeFilter, setActiveFilter] = useState(filters[0]);
+  const filteredProjects = projects.filter(([, , , , , category]) => activeFilter === "All projects" || category === activeFilter);
+
   return (
     <>
       <PageHero title="Project Portfolio" sub="Proven track record of successful project delivery across diverse industries and geographies." />
@@ -17,10 +22,24 @@ export default function ProjectsPage() {
           </div>
         </div>
       </section>
-      <section className="py-8 border-b"><div className="container-custom flex flex-wrap gap-3 justify-center">{["All projects", "Commissioning", "Maintenance", "Safety systems"].map((item, index) => <button key={item} className={`h-9 px-4 rounded-md text-sm font-medium border transition ${index === 0 ? "bg-primary text-white border-blue-700" : "bg-white border-slate-200 hover:bg-slate-100"}`}>{item}</button>)}</div></section>
+      <section className="py-8 border-b">
+        <div className="container-custom flex flex-wrap gap-3 justify-center">
+          {filters.map((item) => (
+            <button
+              key={item}
+              type="button"
+              onClick={() => setActiveFilter(item)}
+              aria-pressed={activeFilter === item}
+              className={`h-9 px-4 rounded-md text-sm font-medium border transition ${activeFilter === item ? "bg-primary text-white border-blue-700" : "bg-white border-slate-200 hover:bg-slate-100"}`}
+            >
+              {item}
+            </button>
+          ))}
+        </div>
+      </section>
       <section className="section-padding">
         <div className="container-custom grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
-          {projects.map(([title, sector, description, achievements, tags]) => (
+          {filteredProjects.map(([title, sector, description, achievements, tags]) => (
             <Reveal className="bg-white rounded-2xl p-6 shadow-lg shadow-blue-700/5 hover:-translate-y-1 transition flex flex-col" key={title}>
               <div className="mb-4"><h3 className="text-xl font-semibold mb-2">{title}</h3><p className="text-sm font-medium text-primary">{sector}</p></div>
               <p className="text-muted leading-relaxed mb-4 grow">{description}</p>

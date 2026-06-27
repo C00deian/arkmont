@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="container-custom py-12 lg:py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
           <div className="lg:col-span-2">
-            <img src={logo} className="h-11 w-auto mb-4" alt="ARKMONT" />
+            <img src={logo} className="h-14 sm:h-16 w-auto mb-4" alt="ARKMONT" />
             <p className="text-slate-300 leading-relaxed max-w-md mb-8">Leading provider of industrial commissioning, testing, and maintenance services. We deliver excellence across oil & gas, petrochemical, power generation, and manufacturing sectors.</p>
             <div className="bg-white/5 p-6 rounded-xl border border-white/10">
               <span className="text-lg font-semibold mb-4 flex items-center gap-2"><FileText className="w-5 text-blue-500" />Corporate details</span>

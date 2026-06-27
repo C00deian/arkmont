@@ -14,13 +14,13 @@ export default function HomePage() {
         <img src={images.factory} className="absolute inset-0 h-full w-full object-cover" alt="Industrial machinery and equipment" />
         <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/40" />
         <div className="container-custom relative text-center">
-          <motion.div className="max-w-4xl mx-auto" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.55 }}>
+          <motion.div className="max-w-3xl mx-auto" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.55 }}>
             <img src={logo} className="h-40 sm:h-48 lg:h-56 w-auto mx-auto mb-12 sm:mb-16 lg:mb-20 invert drop-shadow-xl" alt="ARKMONT" />
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">Industrial commissioning and maintenance excellence</h1>
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight tracking-[-0.02em]">Industrial commissioning and maintenance excellence</h1>
             <p className="text-xl md:text-2xl mb-8 leading-relaxed text-white/90">Delivering precision testing, commissioning, and maintenance services across critical industrial sectors worldwide.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link className="btn btn-primary" to="/contact">Request consultation</Link>
-              <Link className="btn border border-white/20 bg-white/10 text-white backdrop-blur hover:bg-white/20" to="/services">Explore services</Link>
+              <Link className="btn btn-primary text-base" to="/contact">Request consultation</Link>
+              <Link className="btn text-base border border-white/20 bg-white/10 text-white backdrop-blur hover:bg-white/20" to="/services">Explore services</Link>
             </div>
           </motion.div>
         </div>

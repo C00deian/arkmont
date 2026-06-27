@@ -1,7 +1,7 @@
-# Dependenci
+# Dependencies
 node_modules/
 
-# Production Build
+# Production build
 dist/
 
 # Vite
@@ -15,44 +15,30 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# Environment Variables
+# Environment variables
 .env
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
 
-# Cache
+# Cache and coverage
 .cache/
 .parcel-cache/
 .eslintcache
+coverage/
 
 # IDE
 .vscode/
 .idea/
 
-# OS Files
+# OS files
 .DS_Store
 Thumbs.db
 
-# Temporary Files
+# Temporary files
 *.tmp
 *.temp
 
-# Coverage
-coverage/
-
 # TypeScript
 *.tsbuildinfo
-
-# npm
-package-lock.json
-
-# yarn
-yarn.lock
-
-# pnpm
-pnpm-lock.yaml
-
-# Bun
-bun.lockb
